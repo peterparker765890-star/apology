@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100b20">
+
+<title>To My Quiet 💜 | A Letter from Jack</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg: #100b20;
+    --violet: #a98aff;
+    --lavender: #e0d2ff;
+    --pink: #f1b8e8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: #f8f2ff;
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+        radial-gradient(ellipse at 18% 12%, #49316c66, transparent 40%),
+        radial-gradient(ellipse at 85% 55%, #5b2c6b55, transparent 38%),
+        linear-gradient(160deg, #100b20, #17102b, #0c0918);
+}
+
+#stars {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    to {
+        opacity: 0.15;
+        transform: scale(.5);
+    }
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 7%;
+    background: #100b20bb;
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid #ffffff12;
+}
+
+.brand {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--lavender);
+}
+
+.navheart {
+    color: var(--pink);
+}
+
+section {
+    padding: 100px 8%;
+    position: relative;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 115px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--pink);
+    text-transform: uppercase;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 11vw, 112px);
+    font-weight: 500;
+    margin: 24px 0 18px;
+    background: linear-gradient(110deg, white, #d8c2ff, #f3bce7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink);
+    font-size: clamp(35px, 6vw, 62px);
+}
+
+.intro {
+    max-width: 650px;
+    color: #d0c5df;
+    line-height: 1.9;
+    font-size: 14px;
+    margin: 22px auto 30px;
+}
+
+.button {
+    border: 1px solid #d9baff88;
+    color: white;
+    background: linear-gradient(120deg, #8a5bd455, #b75f9b33);
+    padding: 14px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 35px #c28aff55;
+}
+
+.scroll {
+    margin-top: 45px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a99abf;
+}
+
+/* MOON */
+
+.orbit {
+    width: min(75vw, 360px);
+    height: min(75vw, 360px);
+    margin: 45px auto 0;
+    border: 1px solid #c6a6ff35;
+    border-radius: 50%;
+    position: relative;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 0 80px #9b68dc18;
+}
+
+.moon {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff5dc, #d8c4ff 35%, #8b6cba 70%);
+    box-shadow: 0 0 65px #d2b6ff99;
+    position: relative;
+}
+
+.moon::after {
+    content: "";
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: #17102b;
+    left: 35px;
+    top: -12px;
+}
+
+.orbitheart {
+    position: absolute;
+    top: 38px;
+    right: 45px;
+    color: #f4b9e7;
+    font-size: 25px;
+    animation: float 4s infinite;
+}
+
+@keyframes float {
+    50% { transform: translateY(-13px); }
+}
+
+.orbitword {
+    position: absolute;
+    bottom: 34px;
+    color: #d9c5ff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+/* LETTER */
+
+.wrap {
+    max-width: 850px;
+    margin: auto;
+}
+
+.section-label {
+    text-align: center;
+    color: var(--pink);
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.section-title {
+    text-align: center;
+    font: 500 clamp(35px, 6vw, 55px) 'Cormorant Garamond', serif;
+    margin: 15px 0 35px;
+}
+
+.letter {
+    background: linear-gradient(145deg, #ffffff0c, #ffffff04);
+    border: 1px solid #d9c1ff24;
+    border-radius: 24px;
+    padding: clamp(25px, 6vw, 55px);
+    box-shadow: 0 25px 90px #0003;
+}
+
+.letter p {
+    font: 400 clamp(16px, 2.4vw, 19px)/1.95 'Cormorant Garamond', serif;
+    color: #e9e0f3;
+    margin-bottom: 20px;
+}
+
+.letter p:last-child {
+    margin-bottom: 0;
+}
+
+.highlight {
+    color: #f1c3e9;
+}
+
+.divider {
+    text-align: center;
+    color: #caa8ff;
+    letter-spacing: 12px;
+    margin: 28px 0;
+}
+
+/* PROMISES */
+
+.promise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.promise {
+    border: 1px solid #d7bfff25;
+    border-radius: 18px;
+    padding: 24px;
+    background: #ffffff08;
+}
+
+.promise .icon {
+    font-size: 24px;
+}
+
+.promise h3 {
+    font: 600 23px 'Cormorant Garamond', serif;
+    margin: 13px 0 8px;
+    color: #f0dfff;
+}
+
+.promise p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #bfb2d0;
+}
+
+/* ANIME SCENE */
+
+.scene {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.scene-art {
+    min-height: 350px;
+    border: 1px solid #d9baff25;
+    border-radius: 25px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 30%, #614b8b, #221635 50%, #100b20);
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.scene-art svg {
+    width: 100%;
+    max-width: 440px;
+}
+
+.scene-copy h2 {
+    font: 500 42px 'Cormorant Garamond', serif;
+    margin-bottom: 15px;
+}
+
+.scene-copy p {
+    font-size: 13px;
+    line-height: 2;
+    color: #c9bdd8;
+}
+
+.caption {
+    font: italic 18px 'Cormorant Garamond', serif;
+    color: var(--pink);
+    margin-top: 22px;
+}
+
+/* NEW YEAR */
+
+.year {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.year strong {
+    font: 500 clamp(50px, 10vw, 90px) 'Cormorant Garamond', serif;
+    color: #e5d2ff;
+    text-shadow: 0 0 35px #bd91ff55;
+}
+
+.year span {
+    color: var(--pink);
+    font-size: 24px;
+}
+
+/* ENDING */
+
+.signature {
+    font: 42px 'Great Vibes', cursive;
+    color: var(--pink);
+    text-align: right;
+    margin-top: 28px;
+}
+
+.final-line {
+    font: clamp(27px, 5vw, 43px) 'Cormorant Garamond', serif;
+    color: #f0dcff;
+    margin: 40px auto 0;
+    max-width: 650px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px 50px;
+    color: #9285a5;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--pink);
+}
+
+/* REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+
+#musicBtn {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 12;
+    border: 1px solid #d6b9ff55;
+    background: #211532dd;
+    color: #f3ddff;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+@media(max-width:700px) {
+    section { padding: 80px 6%; }
+    .scene { grid-template-columns: 1fr; }
+    .scene-art { min-height: 290px; }
+    .year { gap: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<nav>
+    <div class="brand">A LETTER FROM JACK</div>
+    <div class="navheart">♡ FOR QUIET</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="eyebrow">
+        A little universe, made for one soul
+    </div>
+
+    <h1>My Quiet</h1>
+
+    <p class="script">
+        there is something I need to tell you...
+    </p>
+
+    <p class="intro">
+        Not to win an argument. Not to prove that I'm right.
+        Just to speak honestly, from a heart that knows it made a mistake.
+    </p>
+
+    <a class="button" href="#letter">
+        OPEN MY HEART ↓
+    </a>
+
+    <div class="orbit">
+        <div class="moon"></div>
+        <div class="orbitheart">♡</div>
+        <div class="orbitword">you are my saiyaara</div>
+    </div>
+
+    <div class="scroll">
+        SCROLL SLOWLY · WITH LOVE
+    </div>
+
+</section>
+
+<!-- APOLOGY -->
+
+<section id="letter">
+
+<div class="wrap reveal">
+
+    <div class="section-label">
+        First, the most important words
+    </div>
+
+    <h2 class="section-title">
+        I'm truly sorry, Quiet. 💜
+    </h2>
+
+    <div class="letter">
+
+        <p>My Quiet,</p>
+
+        <p>
+            I know you're angry, and I know I am the reason.
+            This time, I don't want to hide behind explanations
+            or turn this into another argument.
+
+            <span class="highlight">
+                I made a mistake, and I take responsibility for it.
+            </span>
+
+            I'm genuinely sorry for hurting you and for adding
+            heaviness to a heart that already feels so much.
+        </p>
+
+        <p>
+            I know you're sensitive, and I know that sometimes
+            even the little things can stay in your thoughts
+            for a long time.
+
+            I should have been more careful with my words,
+            my actions, and the way I handled the situation.
+
+            You deserved understanding from me,
+            not another reason to feel upset.
+        </p>
+
+        <p>
+            Please don't think this apology is just a way
+            to end the fight.
+
+            I'm saying sorry because I understand that I was wrong.
+
+            I want to learn from this, listen better,
+            communicate more gently, and show through my actions
+            that your feelings matter.
+        </p>
+
+        <div class="divider">✦ ♡ ✦</div>
+
+        <p>
+            We've both known what it feels like to carry
+            a broken chapter from the past.
+
+            Somehow, life brought two people with their own
+            stories together.
+
+            We have had misunderstandings, difficult days,
+            and moments when things felt uncertain.
+
+            But my heart has continued to choose you.
+        </p>
+
+        <p>
+            Jack once thought this connection felt like magic.
+
+            Maybe the magic isn't that we never disagree.
+
+            Maybe it's that two imperfect people can keep
+            learning how to understand each other,
+            with honesty, patience, and care.
+        </p>
+
+        <p>
+            I have believed that you were a beautiful blessing
+            written into my life by God.
+
+            I still hold that belief close.
+
+            And I don't want to take your presence,
+            your trust, or your love for granted.
+        </p>
+
+        <p>
+            <span class="highlight">
+                I'm sorry, Quiet. You matter to me —
+                not only on the easy days, but also on the days
+                when I need to become a better person.
+            </span>
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- PROMISES -->
+
+<section>
+
+<div class="wrap reveal">
+
+    <div class="section-label">
+        What I want you to know
+    </div>
+
+    <h2 class="section-title">
+        You deserve gentleness.
+    </h2>
+
+    <div class="promise-grid">
+
+        <div class="promise">
+            <div class="icon">🌙</div>
+            <h3>I will listen</h3>
+            <p>
+                Not just wait for my turn to speak.
+                I want to understand what you feel,
+                even when it takes time.
+            </p>
+        </div>
+
+        <div class="promise">
+            <div class="icon">🕊️</div>
+            <h3>I will be careful</h3>
+            <p>
+                Your feelings are not something to play with.
+                I'll try to choose my words with more care.
+            </p>
+        </div>
+
+        <div class="promise">
+            <div class="icon">✨</div>
+            <h3>I will show it</h3>
+            <p>
+                An apology means more when actions follow.
+                I want my efforts to be consistent,
+                not just emotional words.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ANIME COUPLE -->
+
+<section>
+
+<div class="wrap scene reveal">
+
+    <div class="scene-art">
+
+        <svg viewBox="0 0 440 360">
+
+            <defs>
+                <linearGradient id="hood" x2="1" y2="1">
+                    <stop stop-color="#353044"/>
+                    <stop offset="1" stop-color="#090912"/>
+                </linearGradient>
+            </defs>
+
+            <!-- Moon -->
+
+            <circle cx="340" cy="65" r="34"
+                    fill="#f2e6ff"/>
+
+            <circle cx="353" cy="54" r="34"
+                    fill="#55406e"/>
+
+            <!-- Stars -->
+
+            <g fill="white">
+                <circle cx="55" cy="55" r="2"/>
+                <circle cx="118" cy="95" r="1.7"/>
+                <circle cx="205" cy="40" r="2"/>
+                <circle cx="285" cy="120" r="1.5"/>
+                <circle cx="390" cy="145" r="2"/>
+                <circle cx="165" cy="145" r="1.3"/>
+            </g>
+
+            <!-- Ground -->
+
+            <path d="M0 280 Q100 240 180 275
+                     T440 260 V360 H0Z"
+                  fill="#171020"/>
+
+            <!-- Boy -->
+
+            <path d="M95 360 Q90 275 125 238
+                     Q155 215 180 250
+                     Q205 290 205 360Z"
+                  fill="url(#hood)"/>
+
+            <path d="M112 250 Q115 195 155 185
+                     Q195 195 198 250
+                     Q175 273 135 267Z"
+                  fill="#17151f"/>
+
+            <!-- Boy glasses -->
+
+            <path d="M135 216 Q155 204 176 218
+                     L180 245 Q155 260 132 244Z"
+                  fill="#b9a5d0"/>
+
+            <rect x="139" y="222" width="17" height="12"
+                  rx="4" fill="none" stroke="#20182c"
+                  stroke-width="2"/>
+
+            <rect x="160" y="222" width="17" height="12"
+                  rx="4" fill="none" stroke="#20182c"
+                  stroke-width="2"/>
+
+            <path d="M156 227h4"
+                  stroke="#20182c" stroke-width="2"/>
+
+            <!-- Girl in niqab -->
+
+            <path d="M225 360 Q222 290 244 252
+                     Q265 224 292 247
+                     Q317 276 318 360Z"
+                  fill="#11101a"/>
+
+            <path d="M238 250 Q239 195 272 184
+                     Q306 195 309 250
+                     Q287 268 258 264Z"
+                  fill="#211c2b"/>
+
+            <path d="M245 222 Q269 196 300 222
+                     L302 257 Q274 276 246 257Z"
+                  fill="#17131f"/>
+
+            <path d="M250 240 Q273 252 297 240"
+                  stroke="#b9a7ca"
+                  stroke-width="1.5"
+                  fill="none"/>
+
+            <!-- Joined hands -->
+
+            <path d="M195 280 Q220 245 244 263"
+                  stroke="#bba0dc"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                  fill="none"/>
+
+            <!-- Shooting star -->
+
+            <path d="M216 155 l4 10 10 4 -10 4
+                     -4 10 -4 -10 -10 -4 10 -4Z"
+                  fill="#f5d9ff"/>
+
+        </svg>
+
+    </div>
+
+    <div class="scene-copy">
+
+        <div class="section-label" style="text-align:left">
+            A little wish beneath the stars
+        </div>
+
+        <h2>
+            To the girl who feels like a universe...
+        </h2>
+
+        <p>
+            You may be quiet on the outside,
+            but I know there are a thousand thoughts
+            and feelings living inside you.
+
+            I hope you never feel that you have to
+            hide them from me.
+        </p>
+
+        <p>
+            You don't have to pretend to be okay
+            just to keep the peace.
+
+            Your voice matters. Your boundaries matter.
+
+            And when you need a little space,
+            I want to respect that too.
+        </p>
+
+        <div class="caption">
+            "You are my saiyaara. 💜"
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- 2027 -->
+
+<section>
+
+<div class="wrap reveal" style="text-align:center">
+
+    <div class="section-label">
+        One year ends · another begins
+    </div>
+
+    <h2 class="section-title">
+        The wish I carried for us
+    </h2>
+
+    <div class="year">
+        <strong>2026</strong>
+        <span>✦ → ✦</span>
+        <strong>2027</strong>
+    </div>
+
+    <div class="letter" style="text-align:left">
+
+        <p>
+            I had imagined ending the final night of 2026
+            with you feeling happy, peaceful, and loved.
+
+            I imagined welcoming 2027 with a smile,
+            sharing little wishes, silly conversations,
+            and beautiful hopes for the days ahead.
+        </p>
+
+        <p>
+            That was something I looked forward to so much.
+
+            And I'm sorry that my own mistake brought sadness
+            into a moment I wanted to make special.
+        </p>
+
+        <p>
+            But I don't want to make you feel that you must
+            forgive me just because a new year is coming.
+
+            Your feelings deserve time.
+
+            If you need space, I'll respect it.
+
+            If and when you're ready, I hope we can talk gently
+            and make a better beginning — at your pace.
+        </p>
+
+        <p>
+            My wish for 2027 is not a perfect love story.
+
+            It's a healthier one:
+
+            More patience, more honesty, more laughter,
+            fewer assumptions, and two people who keep
+            treating each other with kindness.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- FINAL LETTER -->
+
+<section class="closing">
+
+<div class="wrap reveal">
+
+    <div class="section-label">
+        From Jack, with all sincerity
+    </div>
+
+    <h2 class="section-title">
+        One last thing, my Quiet...
+    </h2>
+
+    <div class="letter">
+
+        <p>
+            I cannot promise that I'll never make a mistake.
+
+            But I can promise to take responsibility when I do,
+            to learn instead of repeating it,
+            and to never treat your forgiveness
+            as something I'm automatically owed.
+        </p>
+
+        <p>
+            I see a future worth building with you —
+            not just beautiful dates or midnight wishes,
+            but ordinary mornings, difficult conversations,
+            shared dreams, and a lifetime of choosing kindness.
+
+            I hope, one day, we get to look back at this chapter
+            and see how much we learned.
+        </p>
+
+        <p>
+            For now, please take the time you need.
+
+            You don't have to reply immediately.
+
+            I just wanted you to know that this apology is real,
+            that I understand I hurt you,
+            and that I'm truly sorry.
+        </p>
+
+        <p>
+            May Allah bring peace to your heart,
+            guide us towards what is good,
+            and make the coming days gentle for you.
+
+            Inshallah. ✨
+        </p>
+
+        <div class="signature">
+            Always wishing you peace, — Jack
+        </div>
+
+    </div>
+
+    <div class="final-line">
+        A softer ending to 2026.<br>
+        A more beautiful beginning to 2027. 💜
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    MADE WITH SINCERITY
+    <span>♡</span>
+    FROM JACK TO QUIET
+</footer>
+
+<button id="musicBtn" title="Toggle music">♫</button>
+
+<script>
+
+// Generate background stars
+
+const starBox = document.getElementById('stars');
+
+for (let i = 0; i < 95; i++) {
+
+    const star = document.createElement('i');
+
+    star.className = 'star';
+
+    star.style.left = Math.random() * 100 + '%';
+
+    star.style.top = Math.random() * 100 + '%';
+
+    star.style.animationDelay =
+        Math.random() * 4 + 's';
+
+    star.style.opacity =
+        0.2 + Math.random() * 0.7;
+
+    starBox.appendChild(star);
+
+}
+
+// Scroll reveal animation
+
+const observer = new IntersectionObserver(
+    entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add('visible');
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },
+    { threshold: 0.12 }
+);
+
+document.querySelectorAll('.reveal').forEach(el => {
+    observer.observe(el);
+});
+
+// Gentle optional ambient music
+
+let audioCtx = null;
+let playing = false;
+let timer = null;
+
+const btn = document.getElementById('musicBtn');
+
+function note() {
+
+    if (!audioCtx || !playing) return;
+
+    const notes = [
+        261.63,
+        329.63,
+        392,
+        440,
+        392,
+        329.63
+    ];
+
+    const oscillator = audioCtx.createOscillator();
+
+    const gain = audioCtx.createGain();
+
+    oscillator.type = 'sine';
+
+    oscillator.frequency.value =
+        notes[Math.floor(Math.random() * notes.length)];
+
+    gain.gain.setValueAtTime(
+        0.0001,
+        audioCtx.currentTime
+    );
+
+    gain.gain.exponentialRampToValueAtTime(
+        0.025,
+        audioCtx.currentTime + 0.15
+    );
+
+    gain.gain.exponentialRampToValueAtTime(
+        0.0001,
+        audioCtx.currentTime + 1.8
+    );
+
+    oscillator.connect(gain);
+
+    gain.connect(audioCtx.destination);
+
+    oscillator.start();
+
+    oscillator.stop(audioCtx.currentTime + 1.9);
+
+}
+
+btn.addEventListener('click', async () => {
+
+    if (!audioCtx) {
+
+        audioCtx = new (
+            window.AudioContext ||
+            window.webkitAudioContext
+        )();
+
+    }
+
+    if (audioCtx.state === 'suspended') {
+        await audioCtx.resume();
+    }
+
+    playing = !playing;
+
+    btn.textContent = playing ? 'Ⅱ' : '♫';
+
+    if (playing) {
+
+        note();
+
+        timer = setInterval(note, 1250);
+
+    } else {
+
+        clearInterval(timer);
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
