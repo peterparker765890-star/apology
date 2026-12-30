@@ -299,6 +299,58 @@ h1 {
     color: #bfb2d0;
 }
 
+/* QURAN VERSE */
+
+.quran-card {
+    max-width: 850px;
+    margin: auto;
+    padding: clamp(25px, 6vw, 50px);
+    text-align: center;
+    background: linear-gradient(145deg, #ffffff0c, #ffffff04);
+    border: 1px solid #d9c1ff35;
+    border-radius: 24px;
+    box-shadow: 0 25px 90px #0003;
+}
+
+.quran-reference {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.quran-arabic {
+    font-family: serif;
+    font-size: clamp(25px, 5vw, 37px);
+    line-height: 2;
+    color: #f1dcff;
+    direction: rtl;
+    margin-bottom: 25px;
+}
+
+.quran-translation {
+    font: italic 22px/1.8 'Cormorant Garamond', serif;
+    color: #e5d2ff;
+    margin-bottom: 30px;
+}
+
+.quran-message {
+    border-top: 1px solid #d9baff35;
+    padding-top: 25px;
+    text-align: left;
+}
+
+.quran-message p {
+    font: 400 18px/1.9 'Cormorant Garamond', serif;
+    color: #e9e0f3;
+    margin-bottom: 15px;
+}
+
+.quran-message p:last-child {
+    margin-bottom: 0;
+}
+
 /* ANIME SCENE */
 
 .scene {
@@ -310,18 +362,20 @@ h1 {
 
 .scene-art {
     min-height: 350px;
-    border: 1px solid #d9baff25;
+    border: 1px solid #d9baff35;
     border-radius: 25px;
     overflow: hidden;
-    background: radial-gradient(circle at 50% 30%, #614b8b, #221635 50%, #100b20);
-    display: flex;
-    align-items: end;
-    justify-content: center;
+    background: #17102b;
+    box-shadow: 0 0 35px #a879ff22;
 }
 
-.scene-art svg {
+.scene-art img {
     width: 100%;
-    max-width: 440px;
+    height: 100%;
+    min-height: 350px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
 }
 
 .scene-copy h2 {
@@ -424,6 +478,7 @@ footer span {
     section { padding: 80px 6%; }
     .scene { grid-template-columns: 1fr; }
     .scene-art { min-height: 290px; }
+    .scene-art img { min-height: 290px; }
     .year { gap: 12px; }
 }
 </style>
@@ -627,6 +682,78 @@ footer span {
 
 </section>
 
+<!-- QURAN VERSE -->
+
+<section>
+
+<div class="wrap reveal">
+
+    <div class="section-label">
+        A reminder for every heart
+    </div>
+
+    <h2 class="section-title">
+        Love With Sabr 🌙
+    </h2>
+
+    <div class="quran-card">
+
+        <div class="quran-reference">
+            THE HOLY QUR'AN · SURAH AL-BAQARAH 2:263
+        </div>
+
+        <div class="quran-arabic" lang="ar" dir="rtl">
+            قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَا أَذًى
+        </div>
+
+        <div class="quran-translation">
+            "Kind words and forgiveness are better than charity followed by hurt."
+        </div>
+
+        <div class="divider">✦ ♡ ✦</div>
+
+        <div class="quran-message">
+
+            <p>
+                Even when anger speaks loudly,
+                let kindness speak louder.
+            </p>
+
+            <p>
+                Even when misunderstandings create distance,
+                let patience guide our hearts.
+            </p>
+
+            <p>
+                Never let temporary emotions make us forget
+                the importance of treating each other with kindness.
+            </p>
+
+            <p>
+                I know that words can hurt, and sometimes
+                apologies cannot immediately undo that hurt.
+                I want to learn from my mistakes, choose my words
+                more carefully, and become better through my actions.
+            </p>
+
+            <p>
+                A beautiful bond is not one without misunderstandings,
+                but one where people learn to communicate with
+                kindness, respect, patience and forgiveness.
+            </p>
+
+            <p class="highlight">
+                May Allah guide us towards what is good. 💜
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
 <!-- ANIME COUPLE -->
 
 <section>
@@ -635,105 +762,9 @@ footer span {
 
     <div class="scene-art">
 
-        <svg viewBox="0 0 440 360">
-
-            <defs>
-                <linearGradient id="hood" x2="1" y2="1">
-                    <stop stop-color="#353044"/>
-                    <stop offset="1" stop-color="#090912"/>
-                </linearGradient>
-            </defs>
-
-            <!-- Moon -->
-
-            <circle cx="340" cy="65" r="34"
-                    fill="#f2e6ff"/>
-
-            <circle cx="353" cy="54" r="34"
-                    fill="#55406e"/>
-
-            <!-- Stars -->
-
-            <g fill="white">
-                <circle cx="55" cy="55" r="2"/>
-                <circle cx="118" cy="95" r="1.7"/>
-                <circle cx="205" cy="40" r="2"/>
-                <circle cx="285" cy="120" r="1.5"/>
-                <circle cx="390" cy="145" r="2"/>
-                <circle cx="165" cy="145" r="1.3"/>
-            </g>
-
-            <!-- Ground -->
-
-            <path d="M0 280 Q100 240 180 275
-                     T440 260 V360 H0Z"
-                  fill="#171020"/>
-
-            <!-- Boy -->
-
-            <path d="M95 360 Q90 275 125 238
-                     Q155 215 180 250
-                     Q205 290 205 360Z"
-                  fill="url(#hood)"/>
-
-            <path d="M112 250 Q115 195 155 185
-                     Q195 195 198 250
-                     Q175 273 135 267Z"
-                  fill="#17151f"/>
-
-            <!-- Boy glasses -->
-
-            <path d="M135 216 Q155 204 176 218
-                     L180 245 Q155 260 132 244Z"
-                  fill="#b9a5d0"/>
-
-            <rect x="139" y="222" width="17" height="12"
-                  rx="4" fill="none" stroke="#20182c"
-                  stroke-width="2"/>
-
-            <rect x="160" y="222" width="17" height="12"
-                  rx="4" fill="none" stroke="#20182c"
-                  stroke-width="2"/>
-
-            <path d="M156 227h4"
-                  stroke="#20182c" stroke-width="2"/>
-
-            <!-- Girl in niqab -->
-
-            <path d="M225 360 Q222 290 244 252
-                     Q265 224 292 247
-                     Q317 276 318 360Z"
-                  fill="#11101a"/>
-
-            <path d="M238 250 Q239 195 272 184
-                     Q306 195 309 250
-                     Q287 268 258 264Z"
-                  fill="#211c2b"/>
-
-            <path d="M245 222 Q269 196 300 222
-                     L302 257 Q274 276 246 257Z"
-                  fill="#17131f"/>
-
-            <path d="M250 240 Q273 252 297 240"
-                  stroke="#b9a7ca"
-                  stroke-width="1.5"
-                  fill="none"/>
-
-            <!-- Joined hands -->
-
-            <path d="M195 280 Q220 245 244 263"
-                  stroke="#bba0dc"
-                  stroke-width="5"
-                  stroke-linecap="round"
-                  fill="none"/>
-
-            <!-- Shooting star -->
-
-            <path d="M216 155 l4 10 10 4 -10 4
-                     -4 10 -4 -10 -10 -4 10 -4Z"
-                  fill="#f5d9ff"/>
-
-        </svg>
+        <img
+            src="file_00000000f30492a78d0bbdf173e36cbd.png"
+            alt="Jack and Quiet beneath a beautiful purple starry sky">
 
     </div>
 
